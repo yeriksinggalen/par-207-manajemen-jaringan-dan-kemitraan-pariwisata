@@ -18,3 +18,5 @@ Pratinjau lokal: buka `docs/index.html`, atau jalankan `python3 -m http.server 8
 
 ## Bahan slide
 Kode QR tiap pertemuan tersedia di `docs/assets/`. Setiap kode mengarah langsung ke tampilan pertemuan yang bersangkutan.
+
+Tangkapan layar dan gambar siap ditempatkan di Canva juga ada di [folder aset](docs/assets). [Unduh seluruh bahan slide (ZIP)](https://yeriksinggalen.github.io/par-207-manajemen-jaringan-dan-kemitraan-pariwisata/assets/Bahan-Slide-PAR207-P09-P15.zip).
