@@ -4,7 +4,7 @@ const esc=(s)=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt
 function active(){const req=location.hash.match(/^#p(\d{2})$/)?.[1];return ordered.includes(String(Number(req)))?String(Number(req)):'9'}
 function render(){
  const n=active(),d=lessons[n],code=n.padStart(2,'0');
- nav.innerHTML=ordered.map(k=>`<a href="#p${k.padStart(2,'0')}" ${k===n?'aria-current="page"':''} aria-label="Pertemuan ${k}: ${esc(lessons[k].label)}">P${k.padStart(2,'0')}</a>`).join('');
+ nav.innerHTML=ordered.map(k=>`<a href="#p${k.padStart(2,'0')}" ${k===n?'aria-current="page"':''} aria-label="Pertemuan ${k}: ${esc(lessons[k].label)}"><span>P${k.padStart(2,'0')}</span><small>${esc(lessons[k].label)}</small></a>`).join('');
  document.title=`P${code} · ${d.label} | PAR 207`;
  const href=d.doi?'https://doi.org/'+d.doi:d.href;
  main.innerHTML=`<div class="eyebrow">Pertemuan ${n} / ${esc(d.label)}</div><h2>${esc(d.title)}</h2><p class="lede">${esc(d.intro)}</p>

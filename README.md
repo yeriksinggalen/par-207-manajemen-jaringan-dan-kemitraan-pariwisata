@@ -1,5 +1,9 @@
 # PAR 207 — Manajemen Jaringan dan Kemitraan Pariwisata
 
+![Ilustrasi jejaring desa wisata, pasar, dan dermaga di kawasan pesisir Indonesia](docs/assets/jejaring-pariwisata.jpg)
+
+*Ilustrasi konseptual yang dibuat untuk prototipe; bukan dokumentasi lokasi studi.*
+
 Prototipe pembelajaran interaktif untuk Pertemuan 9–15. Buka [demo](https://yeriksinggalen.github.io/par-207-manajemen-jaringan-dan-kemitraan-pariwisata/), pilih pertemuan, ubah kondisi, pilih tindakan, lalu bandingkan hasilnya.
 
 | Pertemuan | Tampilan |
