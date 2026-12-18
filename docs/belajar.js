@@ -63,7 +63,15 @@
   ],
   "target": "#main > .lede",
   "fallback": "09",
-  "moodle": null
+  "moodle": [
+    72436,
+    72437,
+    72438,
+    72439,
+    72440,
+    72441,
+    72442
+  ]
 };
   const notes = new Map();
   const byID = new Map(rows.map(row => [row[0],row]));
